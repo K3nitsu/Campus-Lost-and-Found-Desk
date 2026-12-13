@@ -1,6 +1,6 @@
 # Campus Lost and Found Desk
 
-A Python console app for a campus desk that receives found-item reports, reviews them in order, and tracks claims. Data is held in memory and resets when the app closes.
+A Python console prototype for Marikina Polytechnic College. It supports a campus desk that receives found-item reports, reviews them in order, and tracks claims. Data is held in memory and resets when the app closes.
 
 ## Run the app
 

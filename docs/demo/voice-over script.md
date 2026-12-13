@@ -6,7 +6,7 @@ If you want to introduce yourself by name, add it after the opening sentence. St
 
 ### 0:00–0:45 · Introduction
 
-Welcome to Campus Lost and Found Desk, a Python console app for tracking found items on campus. Imagine someone finds an umbrella at the main gate and an ID holder at the library on the same day. A campus desk needs to keep those reports in order, find items quickly when someone asks, and correct a mistake if an item is marked as claimed too early. This project handles those tasks in a Python console app. I’ll explain how the data structures work together, then show the real program processing the sample reports, undoing a claim, and searching the item directory.
+Welcome to Campus Lost and Found Desk, a lost-and-found prototype for Marikina Polytechnic College. Imagine someone finds an umbrella at the main gate and an ID holder at the library on the same day. A campus desk needs to keep those reports in order, find items quickly when someone asks, and correct a mistake if an item is marked as claimed too early. This project handles those tasks in a Python console app. I’ll explain how the data structures work together, then show the real program processing the sample reports, undoing a claim, and searching the item directory.
 
 ### 0:45–1:30 · Follow one item through the system
 
