@@ -40,5 +40,5 @@ Run all tests using `python -m unittest -v`.
 
 ## Animated walkthrough
 
-- [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with an intro, an outro, subtitles, original background music, and output captured from the console app.
-- [Timed voice-over script](docs/demo/voice-over%20script.md) for one presenter. Record your narration over the music track.
+- [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with an intro, an outro, subtitles, animation sound effects, and output captured from the console app.
+- [Timed voice-over script](docs/demo/voice-over%20script.md) for one presenter. Record your narration over the sound effects.

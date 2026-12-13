@@ -2,7 +2,7 @@
 
 ## Voice-over script for one presenter
 
-If you want to introduce yourself by name, add it after the opening sentence. Start each section at its timestamp and leave a short pause when a command or result appears. The video includes a low instrumental track. Record your voice on a separate track so you can adjust the music underneath it.
+If you want to introduce yourself by name, add it after the opening sentence. Start each section at its timestamp and leave a short pause when a command or result appears. The video uses brief sound effects at transitions and key actions. Record your voice separately so you can adjust the sound-effect level under your narration.
 
 ### 0:00–0:45 · Introduction
 
