@@ -38,10 +38,6 @@ Use `python3` in place of `python` if that is the command on your system. Enter 
 
 Run all tests using `python -m unittest -v`.
 
-## Submission materials
-
-The `docs` folder contains the technical documentation in Word and PDF and the two-presenter demo guide. Complete the pair details and add the accessible video link after recording. Export the Word document to PDF again after filling in those fields.
-
 ## Animated walkthrough
 
 - [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with an intro, an outro, subtitles, original background music, and output captured from the console app.
