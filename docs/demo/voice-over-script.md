@@ -2,11 +2,11 @@
 
 ## Voice-over script for one presenter
 
-Add your name before recording. Start each section at its timestamp and leave a short pause when a command or result appears. The video includes a low instrumental track. Record your voice on a separate track so you can adjust the music underneath it.
+If you want to introduce yourself by name, add it after the opening sentence. Start each section at its timestamp and leave a short pause when a command or result appears. The video includes a low instrumental track. Record your voice on a separate track so you can adjust the music underneath it.
 
 ### 0:00–0:45 · Introduction
 
-Hi, I’m [your name], and this is Campus Lost and Found Desk. Imagine someone finds an umbrella at the main gate and an ID holder at the library on the same day. A campus desk needs to keep those reports in order, find items quickly when someone asks, and correct a mistake if an item is marked as claimed too early. This project handles those tasks in a Python console app. I’ll explain how the data structures work together, then show the real program processing the sample reports, undoing a claim, and searching the item directory.
+Welcome to Campus Lost and Found Desk, a Python console app for tracking found items on campus. Imagine someone finds an umbrella at the main gate and an ID holder at the library on the same day. A campus desk needs to keep those reports in order, find items quickly when someone asks, and correct a mistake if an item is marked as claimed too early. This project handles those tasks in a Python console app. I’ll explain how the data structures work together, then show the real program processing the sample reports, undoing a claim, and searching the item directory.
 
 ### 0:45–1:30 · Follow one item through the system
 
@@ -50,4 +50,4 @@ Each item record stores a fixed set of fields. The queue, stack, linked list, an
 
 ### 9:40–10:00 · Closing
 
-Campus Lost and Found Desk uses each data structure for a task you can observe in the app. The demonstration shows how reports move through the system, how a claim can be corrected, and how the same item stays searchable. Thank you for watching.
+Campus Lost and Found Desk uses each data structure for a task you can observe in the app. The demonstration shows how reports move through the system, how a claim can be corrected, and how the same item stays searchable. Thank you for watching Campus Lost and Found Desk, from the first report to the final return.

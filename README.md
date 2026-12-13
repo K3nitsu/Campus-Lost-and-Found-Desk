@@ -44,5 +44,5 @@ The `docs` folder contains the technical documentation in Word and PDF and the t
 
 ## Animated walkthrough
 
-- [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with original background music and output captured from the console app.
+- [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with an intro, an outro, subtitles, original background music, and output captured from the console app.
 - [Timed voice-over script](docs/demo/voice-over-script.md) for one presenter. Record your narration over the music track.
