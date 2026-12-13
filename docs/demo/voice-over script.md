@@ -26,7 +26,7 @@ The item directory is a binary search tree keyed by numeric ID. To find a record
 
 ### 4:00–5:00 · Demonstration 1 · Process reports in arrival order
 
-I’m starting the console app with the sample option. The sample file queues three reports: the umbrella at the main gate, the ID holder at the library, and the water bottle in the engineering lab. I’ll enter option nine to preview the first report. The preview shows the umbrella, ID one-oh-one. Now I’ll enter option two to process the next report. The result is still the umbrella, which confirms that the preview left the queue untouched. Two more uses of option two process the ID holder and then the bottle. The order of these results matches the order in which the reports entered the queue. I can now show all three items in the unclaimed list.
+I’m starting the console app with the sample option. The sample file queues three reports: the umbrella at the main gate, the ID holder at the library, and the water bottle in the computer lab. I’ll enter option nine to preview the first report. The preview shows the umbrella, ID one-oh-one. Now I’ll enter option two to process the next report. The result is still the umbrella, which confirms that the preview left the queue untouched. Two more uses of option two process the ID holder and then the bottle. The order of these results matches the order in which the reports entered the queue. I can now show all three items in the unclaimed list.
 
 ### 5:00–6:00 · Demonstration 2 · Claim and undo
 

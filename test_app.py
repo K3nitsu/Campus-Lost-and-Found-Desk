@@ -35,7 +35,7 @@ class ConsoleTests(unittest.TestCase):
 
     def test_tc02_undo_last_claim_first(self):
         output = run_console("2", "2", "2", "4", "101", "4", "103", "5", "6", "101")
-        self.assertIn("Claim undone: #103 | Water Bottle | Engineering Lab | Unclaimed", output)
+        self.assertIn("Claim undone: #103 | Water Bottle | Computer Lab | Unclaimed", output)
         self.assertGreaterEqual(output.count("#101 | Umbrella | Main Gate | Claimed"), 2)
 
     def test_tc03_linked_list_add_and_remove(self):
