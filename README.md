@@ -26,7 +26,6 @@ Run `python -m http.server 8000` from the repository folder and open http://loca
 | `campus_desk/` | Shared Python logic, data structures, and browser and console interfaces |
 | `data/` | Sample reports |
 | `tests/` | Automated tests |
-| `docs/` | Project documentation |
 
 Run the optional console interface with `python -m campus_desk.cli --sample` from the repository root.
 
