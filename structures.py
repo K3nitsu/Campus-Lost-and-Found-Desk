@@ -47,6 +47,12 @@ class ReportQueue:
             self._tail = None
         return item
 
+    def __iter__(self) -> Iterator[FoundItem]:
+        current = self._head
+        while current is not None:
+            yield current.value
+            current = current.next
+
 
 class ClaimStack:
     def __init__(self) -> None:

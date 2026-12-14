@@ -1,8 +1,14 @@
 # Campus Lost and Found Desk
 
-A Python console prototype for Marikina Polytechnic College. It supports a campus desk that receives found-item reports, reviews them in order, and tracks claims. Data is held in memory and resets when the app closes.
+A Python web and console prototype for Marikina Polytechnic College. It supports a campus desk that receives found-item reports, reviews them in order, and tracks claims. Data is held in memory and resets when the app closes.
 
-## Run the app
+## Run the web app
+
+Run `python -m http.server 8000` from the repository folder and visit http://localhost:8000/. The browser downloads Pyodide to run the Python desk logic. Each page starts with three sample reports. Refreshing resets changes, and records are local to each tab.
+
+For GitHub Pages, select **Settings → Pages → Deploy from a branch → main → /(root)** and save.
+
+## Run the console app
 
 Use Python 3.10 or newer. No packages or database are required. From the repository folder, run:
 

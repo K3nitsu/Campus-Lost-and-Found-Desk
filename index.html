@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Campus Lost and Found Desk · MPC</title>
+<link rel="stylesheet" href="desk.css">
+<header><strong><svg class="mark" aria-hidden="true" viewBox="0 0 40 40"><path d="M17 0h6v40h-6zM0 17h40v6H0z"/><path transform="rotate(45 20 20)" d="M17 0h6v40h-6zM0 17h40v6H0z"/></svg> MPC</strong><span>Marikina Polytechnic College</span><small>Campus services</small></header>
+<main>
+<section class="hero">
+<h1>Lost &amp; Found<span>.</span></h1>
+<button id="add" disabled>＋ &nbsp; Report an item</button>
+</section>
+<div class="board">
+<section class="queue">
+<div class="heading"><h2>Report queue</h2><b id="count">—</b></div>
+<div id="next">Starting Python…</div>
+<button id="process" disabled>Process next <span>→</span></button>
+<div id="waiting"></div>
+</section>
+<section class="directory">
+<div class="heading"><h2>Item directory</h2><button id="undo" disabled>↶ Undo claim</button></div>
+<div class="tools">
+<select id="filter" aria-label="Filter status"><option>All items</option><option>Unclaimed</option><option>Claimed</option></select>
+<form id="lookup"><input aria-label="Item ID" placeholder="Search by ID" type="number" min="1" max="999999999"><button aria-label="Search"><svg width="15" height="15" aria-hidden="true" viewBox="0 0 16 16"><path d="M2 14 14 2M3 2h11v11" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></form>
+</div>
+<div id="items"></div>
+</section>
+</div>
+<footer><span id="message" role="status">Loading sample reports…</span><span>Demo session · Refresh to reset</span></footer>
+</main>
+<dialog><form id="report">
+<div class="heading"><h2>Report an item</h2><button type="button" id="close" aria-label="Close">×</button></div>
+<label>Item name<input name="item" required maxlength="60" placeholder="e.g. Blue backpack"></label>
+<label>Found location<input name="location" required maxlength="80" placeholder="e.g. Library"></label>
+<button class="submit">Add to queue →</button>
+</form></dialog>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js" defer></script>
+<script src="desk.js" defer></script>
+</html>
