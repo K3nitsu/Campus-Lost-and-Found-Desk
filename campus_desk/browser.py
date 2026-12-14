@@ -1,14 +1,12 @@
 """Browser commands for the Campus Lost and Found Desk."""
-import csv
 import json
 from dataclasses import asdict
 
-from app import LostAndFoundDesk
+from .desk import LostAndFoundDesk
+from .samples import load_samples
 
 desk = LostAndFoundDesk()
-with open("sample_reports.csv", encoding="utf-8") as sample:
-    for row in csv.DictReader(sample):
-        desk.report(row["name"], row["location"])
+load_samples(desk)
 
 
 def command(action, item_id, name, location):

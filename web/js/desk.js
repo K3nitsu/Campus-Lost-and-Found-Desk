@@ -114,12 +114,22 @@ search.oninput = () => { if (search.validity.valid) refresh(); };
 
 async function start() {
   const python = await loadPyodide();
-  await Promise.all(["structures.py", "app.py", "sample_reports.csv", "web.py"].map(async file => {
+  python.FS.mkdir("campus_desk");
+  python.FS.mkdir("data");
+  const files = [
+    "campus_desk/__init__.py",
+    "campus_desk/structures.py",
+    "campus_desk/desk.py",
+    "campus_desk/samples.py",
+    "campus_desk/browser.py",
+    "data/sample_reports.csv",
+  ];
+  await Promise.all(files.map(async file => {
     const response = await fetch(file);
     if (!response.ok) throw new Error(file);
     python.FS.writeFile(file, await response.text());
   }));
-  python.runPython("exec(open('web.py').read())");
+  python.runPython("from campus_desk.browser import update");
   update = python.globals.get("update");
   refresh();
   element("add").disabled = false;

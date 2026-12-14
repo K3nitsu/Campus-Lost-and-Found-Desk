@@ -5,15 +5,16 @@ import sys
 import unittest
 from pathlib import Path
 
-from app import LostAndFoundDesk
-from structures import FoundItem, ItemDirectory, ReportQueue
+from campus_desk.desk import LostAndFoundDesk
+from campus_desk.structures import FoundItem, ItemDirectory, ReportQueue
 
-PROJECT = Path(__file__).resolve().parent
+PROJECT = Path(__file__).resolve().parents[1]
 
 
 def run_console(*commands: str) -> str:
     result = subprocess.run(
-        [sys.executable, str(PROJECT / "app.py"), "--sample"],
+        [sys.executable, "-m", "campus_desk.cli", "--sample"],
+        cwd=PROJECT,
         input="\n".join((*commands, "0", "")),
         text=True,
         capture_output=True,

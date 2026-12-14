@@ -17,15 +17,17 @@ A Python web app for campus lost-and-found desks. Review reports in arrival orde
 
 Run `python -m http.server 8000` from the repository folder and open http://localhost:8000/. Internet access is needed to download Pyodide.
 
-## Source files
+## Repository structure
 
-| File | Contents |
+| Path | Purpose |
 |---|---|
-| `index.html`, `desk.css`, `desk.js` | Responsive interface, animations, and browser controls |
-| `web.py` | Python commands, filtering, and directory results for the web app |
-| `app.py` | Menu, input validation, and the desk operations that keep the structures in sync |
-| `structures.py` | Found-item ADT, linked FIFO queue, linked LIFO stack, singly linked unclaimed list, and iterative BST |
-| `sample_reports.csv` | Three fictional reports for testing and demonstration |
-| `test_app.py` | Console and structure tests, including the template's five cases |
+| `index.html` | GitHub Pages entry point |
+| `web/` | Browser styles and JavaScript |
+| `campus_desk/` | Shared Python logic, data structures, and browser and console interfaces |
+| `data/` | Sample reports |
+| `tests/` | Automated tests |
+| `docs/` | Project documentation |
 
-Run all tests using `python -m unittest -v`.
+Run the optional console interface with `python -m campus_desk.cli --sample` from the repository root.
+
+Run the tests with `python -m unittest -v`.
