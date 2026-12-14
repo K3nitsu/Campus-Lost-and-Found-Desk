@@ -133,10 +133,10 @@ dialog{max-height:90dvh;overflow:auto}
   .python-loading::before {animation:python-spin .9s linear infinite}
 }
 
-.symbol{width:1em;height:1em;vertical-align:-.12em;margin-right:.35em}
-.demo{display:flex;align-items:center;gap:18px;margin-left:auto}
+.symbol{flex:none;width:1em;height:1em;max-width:26px;max-height:26px;vertical-align:-.12em;margin-right:.35em}
+.demo{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-left:auto}
 .demo b{font-size:16px}
-#reset{display:flex;align-items:center;border:1px solid;padding:10px 14px}
+#reset{display:inline-flex;white-space:nowrap;align-items:center;border:1px solid;padding:10px 14px}
 #reset .symbol{vertical-align:middle}
 footer{font:600 15px/1.45 Arial,Helvetica,sans-serif;text-transform:none;letter-spacing:normal}
 @media(max-width:590px){
