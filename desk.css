@@ -111,3 +111,24 @@ dialog{max-height:90dvh;overflow:auto}
   #process span {transition:transform .24s ease-out}
   #process:enabled:is(:hover,:focus-visible) span {transform:translateX(6px)}
 }
+
+.python-loading {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  font-weight:bold;
+}
+.python-loading::before {
+  content:"";
+  width:24px;
+  height:24px;
+  flex:none;
+  border:3px solid #aaa;
+  border-top-color:var(--ink);
+  border-right-color:var(--ink);
+  border-radius:50%;
+}
+@keyframes python-spin {to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:no-preference) {
+  .python-loading::before {animation:python-spin .9s linear infinite}
+}
