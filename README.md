@@ -1,42 +1,28 @@
 # Campus Lost and Found Desk
 
-A Python web and console prototype for campus lost-and-found desks. It supports a campus desk that receives found-item reports, reviews them in order, and tracks claims. Data is held in memory and resets when the app closes.
+[Open the web demo](https://k3nitsu.github.io/Campus-Lost-and-Found-Desk/)
 
-## Run the web app
+A Python web app for campus lost-and-found desks. Review reports in arrival order, search by ID, record pickups, and undo the latest claim. Pyodide runs Python in the browser. Each tab has its own temporary data.
 
-Run `python -m http.server 8000` from the repository folder and visit http://localhost:8000/. The browser downloads Pyodide to run the Python desk logic. Each page starts with three sample reports. Refreshing resets changes, and records are local to each tab.
+## Try the demo
 
-For GitHub Pages, select **Settings → Pages → Deploy from a branch → main → /(root)** and save.
+1. Wait for the spinner to clear. Select **Process next** three times to add the sample reports to the directory.
+2. Select **Claim** beside the umbrella and then the water bottle. Filter by **Unclaimed** to see the ID holder.
+3. Select **Undo claim** to restore the bottle. Search for **103** to check its status.
+4. Clear the search. Select **×** beside the ID holder and confirm deletion. Search for **102** to verify the result.
+5. Select **Report an item**, enter a name and location, then choose **Add to queue**. Process the new report.
+6. **Refresh demo** asks for confirmation before restoring the three sample reports. A normal browser reload also clears changes.
 
-## Run the console app
+## Run locally
 
-Use Python 3.10 or newer. No packages or database are required. From the repository folder, run:
-
-```sh
-python app.py
-```
-
-To start with the three rows in `sample_reports.csv` already in the report queue, run:
-
-```sh
-python app.py --sample
-```
-
-Use `python3` in place of `python` if that is the command on your system. Enter `?` at any time to reprint the menu.
-
-## Try the sample workflow
-
-1. Use option **9** to preview report #101, then **2** three times to process the three reports in order.
-2. Use **3** to see the unclaimed list. Use **4** with ID **101**, then use **4** again with **103**.
-3. Use **5** once. #103 is restored at the end of the unclaimed list. #101 remains claimed.
-4. Use **6** to look up #103 and #999, then **7** to display the sorted directory.
-5. Use **8** with #102 to remove that unclaimed record. Use **2** to see the empty-queue message.
-6. Use **5** twice to undo the remaining claim and see the empty-stack message. Use **0** to exit.
+Run `python -m http.server 8000` from the repository folder and open http://localhost:8000/. Internet access is needed to download Pyodide.
 
 ## Source files
 
 | File | Contents |
 |---|---|
+| `index.html`, `desk.css`, `desk.js` | Responsive interface, animations, and browser controls |
+| `web.py` | Python commands, filtering, and directory results for the web app |
 | `app.py` | Menu, input validation, and the desk operations that keep the structures in sync |
 | `structures.py` | Found-item ADT, linked FIFO queue, linked LIFO stack, singly linked unclaimed list, and iterative BST |
 | `sample_reports.csv` | Three fictional reports for testing and demonstration |
@@ -46,5 +32,5 @@ Run all tests using `python -m unittest -v`.
 
 ## Animated walkthrough
 
-- [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with an intro, an outro, subtitles, soft instrumental music, and output captured from the console app.
+- [10-minute MP4](docs/demo/campus-lost-and-found.mp4) with an intro, an outro, subtitles, soft instrumental music, and footage of the web app.
 - [Timed voice-over script](docs/demo/voice-over%20script.md) for one presenter. Record your narration over the music.

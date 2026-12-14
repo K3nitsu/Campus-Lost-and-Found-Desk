@@ -147,3 +147,6 @@ footer{font:600 15px/1.45 Arial,Helvetica,sans-serif;text-transform:none;letter-
   h2{font-size:clamp(20px,5.6vw,26px)}
   #undo{padding:7px}
 }
+
+/* Keep sliding queue entries inside the panel as its height changes. */
+#waiting{overflow:clip}
