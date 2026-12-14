@@ -89,3 +89,25 @@ dialog{max-height:90dvh;overflow:auto}
   .tools{grid-template-columns:1fr}
   header small{display:none}
 }
+
+@keyframes rise {
+  from {opacity:0;transform:translateY(12px)}
+}
+@keyframes fade {
+  from {opacity:0}
+}
+@keyframes turn {
+  from {transform:rotate(-90deg)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .mark {animation:turn .75s cubic-bezier(.2,.8,.2,1)}
+  h1,#add,.board {animation:rise .5s cubic-bezier(.2,.8,.2,1) backwards}
+  #add {animation-delay:70ms}
+  .board {animation-delay:120ms}
+  dialog[open] {animation:rise .28s ease-out}
+  dialog[open]::backdrop {animation:fade .22s ease-out}
+  button {transition:background-color .18s,color .18s,transform .14s,opacity .2s}
+  button:enabled:active {transform:scale(.97)}
+  #process span {transition:transform .24s ease-out}
+  #process:enabled:is(:hover,:focus-visible) span {transform:translateX(6px)}
+}

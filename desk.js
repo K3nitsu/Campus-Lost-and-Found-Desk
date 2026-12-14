@@ -32,6 +32,32 @@ function row(item, pending) {
   return line;
 }
 
+// Match rows across renders so unchanged records stay still.
+function snapshot() {
+  return new Map([...document.querySelectorAll("#next,#count,.row")].map(el => {
+    const key = el.id || el.parentElement.id + el.querySelector(".number").textContent;
+    return [key, {el, text: el.textContent, top: el.offsetTop}];
+  }));
+}
+
+function animateChanges(before) {
+  const timing = {duration: 350, easing: "cubic-bezier(.2,.8,.2,1)"};
+  for (const [key, current] of snapshot()) {
+    const old = before.get(key);
+    if (!old || current.text !== old.text) {
+      current.el.animate([
+        {opacity: .35, transform: "translateY(9px)"},
+        {opacity: 1, transform: "translateY(0)"}
+      ], timing);
+    } else if (old.top !== current.top && Math.abs(old.top - current.top) < 150) {
+      current.el.animate([
+        {transform: "translateY(" + (old.top - current.top) + "px)"},
+        {transform: "translateY(0)"}
+      ], timing);
+    }
+  }
+}
+
 function refresh(action = "", id = 0, name = "", location = "") {
   if (!update) return;
   if (action) {
@@ -39,6 +65,7 @@ function refresh(action = "", id = 0, name = "", location = "") {
     filter.value = "All items";
   }
   const state = JSON.parse(update(action, id, name, location, filter.value, search.value));
+  const before = matchMedia("(prefers-reduced-motion: no-preference)").matches && snapshot();
   const [first, ...waiting] = state.queue;
   element("count").textContent = state.queue.length;
   element("process").disabled = !first;
@@ -59,6 +86,7 @@ function refresh(action = "", id = 0, name = "", location = "") {
       filtered ? "Try another ID or status." : "Process the next report to add it to the directory.");
     items.append(empty);
   }
+  if (before) animateChanges(before);
   element("message").textContent = state.message || "Python ready";
 }
 
