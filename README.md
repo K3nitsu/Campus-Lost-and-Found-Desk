@@ -29,8 +29,3 @@ Run `python -m http.server 8000` from the repository folder and open http://loca
 | `test_app.py` | Console and structure tests, including the template's five cases |
 
 Run all tests using `python -m unittest -v`.
-
-## Animated walkthrough
-
-- [Watch the 10-minute walkthrough](https://k3nitsu.github.io/Campus-Lost-and-Found-Desk/docs/demo/campus-lost-and-found.mp4?v=98f1141) or [download the MP4](https://raw.githubusercontent.com/K3nitsu/Campus-Lost-and-Found-Desk/main/docs/demo/campus-lost-and-found.mp4) (12.9 MB). The video includes animated diagrams, subtitles, background music, and a web app demonstration starting at 4:00.
-- [Timed voice-over script](docs/demo/voice-over%20script.md) for one presenter. Record your narration over the music.
