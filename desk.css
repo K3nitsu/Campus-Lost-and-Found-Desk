@@ -132,3 +132,18 @@ dialog{max-height:90dvh;overflow:auto}
 @media (prefers-reduced-motion:no-preference) {
   .python-loading::before {animation:python-spin .9s linear infinite}
 }
+
+.symbol{width:1em;height:1em;vertical-align:-.12em;margin-right:.35em}
+.demo{display:flex;align-items:center;gap:18px;margin-left:auto}
+.demo b{font-size:16px}
+#reset{display:flex;align-items:center;border:1px solid;padding:10px 14px}
+#reset .symbol{vertical-align:middle}
+footer{font:600 15px/1.45 Arial,Helvetica,sans-serif;text-transform:none;letter-spacing:normal}
+@media(max-width:590px){
+  header{align-items:stretch;flex-direction:column;gap:10px}
+  .demo{margin:0;justify-content:space-between;gap:6px}
+  .demo b,#reset{font-size:15px}
+  #reset{padding:9px}
+  h2{font-size:clamp(20px,5.6vw,26px)}
+  #undo{padding:7px}
+}
