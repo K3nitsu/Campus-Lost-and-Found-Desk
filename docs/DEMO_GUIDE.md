@@ -4,7 +4,7 @@ Target length: 13 minutes. Both partners should appear or speak. Screen-share th
 
 ## 0:00–2:30 Overview and data-structure mapping
 
-**Partner 1** introduces the pair, the desk's purpose as a prototype for Marikina Polytechnic College, and the item fields. Show the menu and explain that a report is pending until staff processes it. A processed item becomes searchable and appears on the unclaimed list.
+**Partner 1** introduces the pair, the desk's purpose as a prototype for campus lost-and-found desks, and the item fields. Show the menu and explain that a report is pending until staff processes it. A processed item becomes searchable and appears on the unclaimed list.
 
 **Partner 2** explains the data flow: the queue controls intake order, the linked list tracks available items, and the stack stores claims in undo order. Point out that the directory retains both claimed and unclaimed records. The app uses Python's standard library and keeps records for the current session.
 

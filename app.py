@@ -65,7 +65,7 @@ class LostAndFoundDesk:
 
 
 MENU = """Campus Lost and Found Desk
-Prototype for Marikina Polytechnic College
+Found item intake and claims
 1. Report a found item
 2. Process the next report
 3. View unclaimed items
